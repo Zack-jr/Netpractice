@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by <login>.*
+*This project has been created as part of the 42 curriculum by <zalabib->.*
 
 # NetPractice
 
@@ -23,7 +23,7 @@ Each level builds on the previous ones:
 1. Download the project archive from the project page and extract it into any folder.
 2. In that folder, run:
 
-   ```sh
+   ```bash
    ./run.sh
    ```
 
@@ -72,8 +72,11 @@ Before leaving each level, click **Get my config** to download that level's conf
 
 ### References
 
-<!-- List the documentation, articles and tutorials you used. -->
+For this project, I used one youtube video, as well as AI (Claude, Siri) in order to understand new concepts.
+
+https://www.youtube.com/watch?v=HQUw0CfQWAM&t=1097s
 
 ### Use of AI
 
-<!-- Describe how you used AI: which tasks, and which parts of the project. -->
+I used AI to take notes, clarify some questions or obscure points and help me find bugs inside my logic and
+alert me on specific knowledge I must have to avoid certain traps.
